@@ -6,21 +6,6 @@
 
 soong_namespace {
     imports: [
-        "hardware/qcom-caf/msm8953",
-        "vendor/qcom/opensource/display",
+        "device/motorola/msm8953-common",
     ],
-}
-
-install_symlink {
-    name: "dsp_symlink",
-    vendor: true,
-    installed_location: "lib/dsp",
-    symlink_target: "/vendor/dsp",
-}
-
-install_symlink {
-    name: "firmware_mount_symlink",
-    vendor: true,
-    installed_location: "f",
-    symlink_target: "/vendor/firmware_mnt",
 }
