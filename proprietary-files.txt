@@ -208,3 +208,6 @@ product/lib64/libdtvtuner.so|1667ff29c199f9ae9abe1d57f9a43300ab594b07
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice|615061720c7da889c92e38c197042a2a32ca071d|29a4f771d34fcc1cacecb117da2ef2d05a751fcb
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc|7574aa1db5fc0a8343cdd8910e62994d650fbe59|7574aa1db5fc0a8343cdd8910e62994d650fbe59
 vendor/lib/com.fingerprints.extension@1.0_vendor.so|8d367c200fb1bc6e6e1cde06008c783d3873caf7|f2fc9d60f97583ae2accbcaed7fb4c7a90cea3fe
+
+# Radio - from LA.UM.10.6.2.r1-02500-89xx.0
+vendor/bin/rmt_storage|6d9f85a43885e351b57108bed4f7f15a7dac335b
