@@ -1,4 +1,4 @@
-import init.hidl.sensor.rc
+import /vendor/etc/init/hw/init.hidl.sensor.rc
 
 on init
 

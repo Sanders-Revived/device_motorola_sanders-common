@@ -56,20 +56,18 @@ def rename_ppeiscore_symbols(
         ]
     )
 
+
 namespace_imports = [
+    'device/motorola/msm8953-common',
     'device/motorola/sanders',
+    'vendor/motorola/msm8953-common',
     'hardware/motorola',
     'hardware/qcom-caf/msm8953',
-    'hardware/qcom-caf/wlan',
-    'vendor/qcom/opensource/dataservices',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/display',
 ]
 
 blob_fixups: blob_fixups_user_type = {
-
-    'vendor/bin/charge_only_mode': blob_fixup()
-        .add_needed('libmemset_shim.so'),
 
     'vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice': blob_fixup()
         .binary_regex_replace(b'/firmware/image', b'/vendor/f/image'),
@@ -104,6 +102,7 @@ blob_fixups: blob_fixups_user_type = {
 
     'vendor/lib/libmmcamera_hdr_gb_lib.so': blob_fixup()
         .add_needed('liblog.so'),
+
     'vendor/lib/libmmcamera2_stats_modules.so': blob_fixup()
         .replace_needed('libgui.so', 'libgui_shim_vendor.so')
         .remove_needed('libandroid.so')
@@ -140,5 +139,7 @@ module = ExtractUtilsModule(
 )
 
 if __name__ == '__main__':
-    utils = ExtractUtils.device(module)
+    utils = ExtractUtils.device_with_common(
+        module, 'msm8953-common', module.vendor
+    )
     utils.run()
