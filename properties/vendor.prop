@@ -4,6 +4,7 @@ vendor.audio.feature.spkr_prot.enable=false
 vendor.audio.feature.vbat.enable=false
 vendor.audio.feature.wsa.enable=false
 persist.vendor.audio.speaker.prot.enable=false
+persist.vendor.audio.fluence.speaker=true
 persist.vendor.audio.calfile0=/vendor/etc/acdbdata/Global_cal.acdb
 persist.vendor.audio.calfile1=/vendor/etc/acdbdata/Bluetooth_cal.acdb
 persist.vendor.audio.calfile2=/vendor/etc/acdbdata/General_cal.acdb
