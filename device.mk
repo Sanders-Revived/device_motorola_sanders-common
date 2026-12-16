@@ -56,6 +56,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1.vendor
 
+# Gatekeeper & Keymaster
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl:64 \
+    android.hardware.gatekeeper@1.0-service \
+    android.hardware.keymaster@4.0-service
+
 # Init & Rootdir
 PRODUCT_PACKAGES += \
     fstab.qcom \
