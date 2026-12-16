@@ -13,6 +13,7 @@ TARGET_OTA_ASSERT_DEVICE := sanders
 TARGET_SCREEN_DENSITY := 420
 
 # Kernel
+BOARD_KERNEL_CMDLINE += androidboot.super_partition=system
 BOARD_KERNEL_IMAGE_NAME := Image.gz
 BOARD_KERNEL_SEPARATED_DT := true
 TARGET_KERNEL_CONFIG := sanders_defconfig
@@ -27,6 +28,7 @@ BOARD_SUPER_PARTITION_METADATA_DEVICE := system
 
 # NFC
 NXP_CHIP_TYPE := PN551
+BOARD_NFC_CHIPSET := pn551
 
 # Partitions - Sizes & Dynamic Types
 TARGET_COPY_OUT_ODM := odm
