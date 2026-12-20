@@ -19,6 +19,9 @@ BOARD_KERNEL_SEPARATED_DT := true
 TARGET_KERNEL_CONFIG := sanders_defconfig
 TARGET_KERNEL_RECOVERY_CONFIG := sanders_recovery_defconfig
 
+# HIDL
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/configs/vintf/manifest.xml
+
 # Keymaster
 TARGET_PROVIDES_KEYMASTER := true
 
