@@ -217,3 +217,6 @@ vendor/lib64/hw/gatekeeper.msm8953.so
 
 # Keystore - from FP3-REL-6.A.040.4-gms-c8a26ca8-user
 vendor/lib64/hw/keystore.msm8953.so
+
+# Qualcomm secure environment
+vendor/bin/qseecomd|12fde638ad4528c06fe336342862fd0ffc033dd0
